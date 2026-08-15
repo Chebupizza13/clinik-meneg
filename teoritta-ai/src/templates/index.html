@@ -1,0 +1,295 @@
+<!--{% extends "base.html" %}-->
+
+<!--&lt;!&ndash;{% block title %}Главная | Teoritta{% endblock %}&ndash;&gt;-->
+
+<!--{% block content %}-->
+
+<!--<div class="page-container">-->
+<!--    <div class="wrapper">-->
+<!--        <div class="container-services">-->
+
+<!--            &lt;!&ndash; Заголовок &ndash;&gt;-->
+<!--            <div class="services-header">-->
+<!--                <h2>Создаем Визуал</h2>-->
+<!--                <h3>Который Работает</h3>-->
+<!--                <p>Дизайн, сайты и AI-контент, которые приносят результат</p>-->
+<!--            </div>-->
+
+<!--            &lt;!&ndash; Карточки &ndash;&gt;-->
+<!--            <div class="services-cards">-->
+
+<!--                &lt;!&ndash; CARD 1 &ndash;&gt;-->
+<!--                <div class="card glow1">-->
+<!--                    <div class="card-top">-->
+<!--                    <span class="icon">-->
+<!--                        <img class="ic-card" src="../../static/assets/icons/Card-nib_01.png" alt="✒">-->
+<!--                    </span>-->
+<!--                        <span class="number">01</span>-->
+<!--                    </div>-->
+
+<!--                    <h4>DESIGN</h4>-->
+
+<!--                    <p>-->
+<!--                        Создаём визуал который делает бренд заметным-->
+<!--                    </p>-->
+
+<!--                    <div class="arrow">→</div>-->
+<!--                </div>-->
+
+<!--                &lt;!&ndash; CARD 2 &ndash;&gt;-->
+<!--                <div class="card glow2">-->
+<!--                    <div class="card-top">-->
+<!--                        <span class="icon">&lt; / &gt;</span>-->
+<!--                        <span class="number">02</span>-->
+<!--                    </div>-->
+
+<!--                    <h4>WEB</h4>-->
+
+<!--                    <p>-->
+<!--                        Сайты которые выглядят и продают-->
+<!--                    </p>-->
+
+<!--                    <div class="arrow">→</div>-->
+<!--                </div>-->
+
+<!--                &lt;!&ndash; CARD 3 &ndash;&gt;-->
+<!--                <div class="card glow3">-->
+<!--                    <div class="card-top">-->
+<!--                        <span class="icon">▶</span>-->
+<!--                        <span class="number">03</span>-->
+<!--                    </div>-->
+
+<!--                    <h4>PRODUCTION</h4>-->
+
+<!--                    <p>-->
+<!--                        AI-контент и монтаж который привлекает <br>и удерживает внимание-->
+<!--                    </p>-->
+
+<!--                    <div class="arrow">→</div>-->
+<!--                </div>-->
+
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
+
+<!--    <div class="mars">-->
+<!--        <div class="container-information">-->
+
+<!--        </div>-->
+<!--    </div>-->
+
+<!--    <div class="info">-->
+
+<!--    </div>-->
+
+<!--</div>-->
+<!--{% endblock %}-->
+
+<!--&lt;!&ndash;css&ndash;&gt;-->
+
+<!--.page-container {-->
+<!--position: relative;-->
+<!--width: 100%;-->
+<!--overflow-x: hidden; /* скрываем выступы круга по горизонтали */-->
+<!--}-->
+
+<!--.wrapper {-->
+<!--background-image: url("../../assets/images/Fon-lightning.png");-->
+<!--background-repeat: no-repeat;-->
+<!--background-size: cover;-->
+<!--/*background-position: center -140px;*/-->
+<!--background-position: center;-->
+<!--width: 100%;-->
+<!--height: 1000px;-->
+<!--/*text-align: center;*/-->
+<!--display: flex;-->
+<!--justify-content: center;-->
+<!--align-items: center;-->
+<!--}-->
+
+<!--.container-services {-->
+<!--font-family: "JournalSans", sans-serif;-->
+<!--font-weight: 100;-->
+<!--text-decoration: none;-->
+<!--position: relative;-->
+<!--height: 100%;-->
+
+<!--/* Добавьте эти строки: */-->
+<!--display: flex;-->
+<!--flex-direction: column; /* Выстраиваем элементы в колонку (сверху вниз) */-->
+<!--/*align-items: center;*/-->
+<!--/*margin: 3px 0 0 0 ;*/-->
+<!--padding: 180px 0 0 0;-->
+<!--}-->
+
+<!--/* контейнер */-->
+<!--.container-services {-->
+<!--width: 1200px;-->
+<!--margin: 0 auto;-->
+<!--}-->
+
+<!--/* ===== HEADER ===== */-->
+<!--.services-header {-->
+<!--text-align: center;-->
+<!--margin-bottom: 80px;-->
+<!--}-->
+
+<!--.services-header h2 {-->
+<!--font-size: 56px;-->
+<!--color: #fff;-->
+<!--font-weight: 300;-->
+<!--}-->
+
+<!--.services-header h3 {-->
+<!--font-size: 48px;-->
+<!--color: #bfbfbf;-->
+<!--font-weight: 200;-->
+<!--/*margin-top: 10px;*/-->
+<!--}-->
+
+<!--.services-header p {-->
+<!--margin-top: 20px;-->
+<!--color: #777;-->
+<!--font-size: 16px;-->
+<!--}-->
+
+<!--/* ===== CARDS ===== */-->
+<!--.services-cards {-->
+<!--display: flex;-->
+<!--justify-content: space-between;-->
+<!--gap: 30px;-->
+<!--}-->
+
+<!--/* карточка */-->
+<!--.card {-->
+<!--width: 360px;-->
+<!--height: 280px;-->
+
+<!--padding: 30px;-->
+
+<!--border-radius: 12px;-->
+<!--border: 1px solid rgba(255, 255, 255, 0.08);-->
+
+<!--/*background: rgba(255, 255, 255, 0.01);*/-->
+
+<!--backdrop-filter: blur(2px);-->
+
+<!--position: relative;-->
+
+<!--transition: all 0.3s ease;-->
+<!--}-->
+
+<!--/* верх */-->
+<!--.card-top {-->
+<!--display: flex;-->
+<!--justify-content: space-between;-->
+<!--align-items: center;-->
+
+<!--margin-bottom: 30px;-->
+<!--}-->
+
+<!--.icon {-->
+<!--color: #db4804;-->
+<!--font-size: 22px;-->
+<!--}-->
+
+<!--.number {-->
+<!--color: #db4804;-->
+<!--font-size: 14px;-->
+<!--}-->
+
+<!--/* заголовок */-->
+<!--.card h4 {-->
+<!--color: #db4804;-->
+<!--letter-spacing: 2px;-->
+<!--font-size: 22px;-->
+<!--margin-bottom: 15px;-->
+<!--}-->
+
+<!--/* текст */-->
+<!--.card p {-->
+<!--color: #aaa;-->
+<!--font-size: 15px;-->
+<!--line-height: 1.5;-->
+<!--}-->
+
+<!--.ic-card {-->
+<!--height: 30px;-->
+<!--width: 30px;-->
+<!--}-->
+
+<!--/* стрелка */-->
+<!--.arrow {-->
+<!--position: absolute;-->
+<!--bottom: 20px;-->
+<!--left: 30px;-->
+
+<!--color: #db4804;-->
+<!--font-size: 18px;-->
+
+<!--transition: transform 0.3s ease;-->
+<!--}-->
+
+<!--/* ===== HOVER ===== */-->
+<!--.card:hover {-->
+<!--transform: translateY(-10px);-->
+
+<!--border: 1px solid rgba(255, 106, 0, 0.4);-->
+
+<!--box-shadow:-->
+<!--0 0 20px rgba(255, 106, 0, 0.2),-->
+<!--0 0 40px rgba(255, 106, 0, 0.1);-->
+<!--}-->
+
+
+<!--.card:hover .arrow {-->
+<!--transform: translateX(6px);-->
+<!--}-->
+
+
+<!--/*Марс-круг света*/-->
+<!--.mars {-->
+<!--width: 150vw;-->
+<!--height: 1000px;-->
+<!--border-radius: 50%;-->
+<!--background: #000000;-->
+<!--position: relative;-->
+<!--left: 50%;-->
+<!--transform: translateX(-50%);-->
+<!--top: -130px;-->
+<!--border: 0;-->
+
+<!--box-shadow:-->
+<!--/* МАСКИРУЮЩАЯ ТЕНЬ — закрывает чёрный край */-->
+<!--/*    0 0 0 2px rgb(128, 56, 6),*/-->
+<!--/* Внешнее свечение (дальнее) */-->
+<!--0 0 50px 10px rgba(255, 129, 0, 0.3),-->
+<!--/* Внешнее свечение (ближнее) */-->
+<!--0 0 10px 5px rgba(255, 98, 0, 0.3),-->
+<!--/* Внутренние тени */-->
+<!--inset 0 0 5px 2px rgba(255, 255, 255, 0.6),-->
+<!--inset 0 0 15px 5px rgba(255, 98, 0, 0.8),-->
+<!--inset 0 0 70px 5px rgba(101, 19, 18, 0.57);-->
+<!--}-->
+
+<!--.mars::after {-->
+<!--content: '';-->
+<!--position: absolute;-->
+<!--top: 0; left: 0; right: 0; bottom: 0;-->
+<!--border-radius: inherit;-->
+<!--box-shadow: inset 0 0 0 1px rgb(143, 61, 7); /* тонкая внутренняя обводка */-->
+<!--pointer-events: none;-->
+<!--}-->
+
+<!--.info {-->
+<!--position: relative;-->
+<!--width: 100%;-->
+<!--height: 800px;-->
+<!--background: #000000;-->
+<!--top: -420px;-->
+<!--}-->
+
+
+
+
+

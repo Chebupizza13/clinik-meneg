@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "JournalSans";
+    src: url("../../assets/fonts/JournalSansNew-Bold.85652a46ce8e8c829d3b.woff2") format("woff2"),
+    url("../../assets/fonts/JournalSansNew-Bold.cc753a534e8522c33c75.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

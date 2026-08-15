@@ -1,0 +1,6 @@
+:root {
+    --accent-color: #ff6a00;
+    --glow-color: #ff6a00;
+    --theme-color: #ff6a00;
+    --color-transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Teoritta</title>
+
+    <link rel="stylesheet" href="../static/styles/main.css">
+    <script type="module" defer src="../static/scripts/main.js"></script>
+</head>
+<body>
+
+{% include "includes/header.html" %}
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+{% include "includes/footer.html" %}
+
+</body>
+</html>

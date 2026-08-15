@@ -1,0 +1,219 @@
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    background-color: #fff0;
+    border-bottom: none;
+    /*background: rgba(255, 255, 255, 0.1);*/
+    /*border-bottom: 1px solid rgba(255, 255, 255, 0.2);*/
+}
+
+.header__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+
+}
+
+.header__logo {
+    position: relative;
+    display: inline-block;
+}
+
+.header__logo::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+    height: 55%;
+
+    background: radial-gradient(
+            ellipse at center,
+            rgba(210, 230, 255, 0.35) 0%,
+            rgba(190, 220, 255, 0.18) 40%,
+            transparent 75%
+    );
+
+    filter: blur(9px);
+    z-index: -1;
+    opacity: 0.6;
+
+    animation: logoGlow 4s ease-in-out infinite;
+}
+
+/* очень мягкая пульсация */
+@keyframes logoGlow {
+    0%   { opacity: 0.55; }
+    50%  { opacity: 0.75; }
+    100% { opacity: 0.55; }
+}
+
+/* лёгкое усиление при наведении */
+.header__logo:hover::before {
+    opacity: 0.85;
+    filter: blur(11px);
+}
+
+@keyframes logoGlow {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
+
+.header__logo::before {
+    animation: logoGlow 3s ease-in-out infinite;
+}
+
+.header__logo-teo--image {
+    width: 120px;
+    height: 45px;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.header__logo-teo--image:hover {
+    transform: scale(1.02);
+}
+
+
+.header__logo-2--image {
+    height: 40px;
+    width: 50px;
+}
+
+.header__menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.header__link {
+    font-family: "JournalSans", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+    position: relative;
+    padding-bottom: 10px;
+    transition: color var(--color-transition, 0.6s ease), opacity 0.3s ease;
+
+    text-shadow:
+            0 0 4px rgba(255, 255, 255, 0.2),
+            0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+.header__link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent-color, #ff6a00);
+    box-shadow: 0 0 8px color-mix(in srgb, var(--accent-color, #ff6a00) 60%, transparent);
+    transition:
+            transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+            background var(--color-transition, 0.6s ease),
+            box-shadow var(--color-transition, 0.6s ease);
+}
+
+.header__link--active {
+    color: var(--accent-color, #ff6a00);
+    text-shadow:
+            0 0 8px color-mix(in srgb, var(--accent-color, #ff6a00) 40%, transparent),
+            0 0 16px color-mix(in srgb, var(--accent-color, #ff6a00) 20%, transparent);
+}
+
+.header__link--active::after {
+    transform: translateX(-50%) scale(1);
+}
+
+.header__link:hover {
+    opacity: 1;
+    color: #fff;
+
+    text-shadow:
+            0 0 6px rgba(255, 255, 255, 0.5),
+            0 0 14px rgba(255, 255, 255, 0.25);
+}
+
+.header__link--active:hover {
+    color: var(--accent-color, #ff6a00);
+}
+
+.header__contacts {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__phone {
+    color: white;
+    text-decoration: none;
+}
+
+.button {
+    --btn-color: var(--accent-color, #ff7a1a);
+
+    padding: 10px 22px;
+    border-radius: 10px;
+    border: 1px solid var(--btn-color);
+    background: transparent;
+
+    font-family: "JournalSans", sans-serif;
+    color: var(--btn-color);
+    font-size: 14px;
+    font-weight: 400;
+
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+            0 0 8px color-mix(in srgb, var(--btn-color) 25%, transparent),
+            inset 0 0 8px color-mix(in srgb, var(--btn-color) 15%, transparent);
+
+    transition:
+            border-color var(--color-transition, 0.6s ease),
+            color var(--color-transition, 0.6s ease),
+            box-shadow 0.4s ease,
+            transform 0.25s ease;
+}
+
+.button:hover {
+    border: 1px solid color-mix(in srgb, var(--btn-color) 90%, white);
+    color: color-mix(in srgb, var(--btn-color) 90%, white);
+
+    box-shadow:
+            0 0 12px color-mix(in srgb, var(--btn-color) 50%, transparent),
+            0 0 25px color-mix(in srgb, var(--btn-color) 35%, transparent),
+            inset 0 0 10px color-mix(in srgb, var(--btn-color) 25%, transparent);
+}
+
+
+.button:active {
+    transform: scale(0.96);
+}
+
+.button--primary {
+    transition: all 0.6s ease;
+}
